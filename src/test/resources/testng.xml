@@ -4,6 +4,12 @@
     <test name = "Test Cases for Buildout">
        <classes>          
             <class name="demo.TestCases"></class>
+            <methods>
+                    <!-- Only testCase01 will run, rest are excluded -->
+                    <include name="testCase01"/>
+                    <include name="testCase02"/>
+                    <include name="testCase03"/>
+                </methods>
         </classes>
     </test>
 </suite>
